@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "DAC",
+    "slug": "dac-super-app",
+    "scheme": "dacsuperapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.digitalassetscapital.superapp"
+    },
+    "android": {
+      "package": "com.digitalassetscapital.superapp",
+      "adaptiveIcon": {
+        "backgroundColor": "#0C2137",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0C2137",
+          "image": "./assets/design/dac-mark.webp",
+          "imageWidth": 96
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
